@@ -19,7 +19,6 @@ public:
                     res.push_back({s,e});
                 }
             }
-            
             else{
                 if(end2>=start1){
                     int s = max(start1,start2);
